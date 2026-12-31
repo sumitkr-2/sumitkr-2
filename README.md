@@ -19,6 +19,7 @@ I build full-stack applications and backend systems with an emphasis on reliabil
 
 | Project | Engineering highlights | Stack |
 | :--- | :--- | :--- |
+| **[British Auction RFQ System](https://github.com/sumitkr-2/Go_Task)** | Reverse-bidding platform with transaction-safe bid validation, deterministic ranking, row-level locking, audit history, and automatic deadline extension to prevent bid sniping. | FastAPI, React, TypeScript, PostgreSQL, Pytest |
 | **[Sentinellus v2.3](https://github.com/sumitkr-2/sentinellus-updated)** | Container orchestration demo with least-loaded routing, circuit breakers, health checks, self-healing, autoscaling, and concurrent load testing. | Python, FastAPI, React, Docker, Redis |
 | **[CliniVerse Care](https://github.com/sumitkr-2/CliniVerse-AI)** | AI medical-document assistant with OCR, retrieval-augmented generation (RAG), user-scoped retrieval, persistent conversations, and streaming responses. | FastAPI, React, PostgreSQL, Redis, ChromaDB, Gemini |
 | **[Newtonite Operations Management](https://github.com/sumitkr-2/newtonite-operations-management)** | Transactional work-management system with role-based authorization, row locks, optimistic concurrency, idempotency keys, and audit history. [Demo](https://youtu.be/R-nrlxun-Bo). | TypeScript, Express, React, PostgreSQL, Vitest |
